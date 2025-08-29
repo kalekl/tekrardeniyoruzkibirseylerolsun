@@ -1,0 +1,2 @@
+# tekrardeniyoruzkibirseylerolsun
+allahimlutfentekteyapayimzordegil
